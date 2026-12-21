@@ -1,0 +1,14 @@
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# .NET
+backend/bin/
+backend/obj/
+backend/wwwroot/
+backend/*.db
+
+# OS / IDE
+.vs/
+.DS_Store
